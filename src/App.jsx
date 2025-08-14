@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Card, CardContent, CardHeader, CardTitle, Button, Badge, Input, Textarea, Checkbox, Tabs, TabsList, TabsTrigger, TabsContent } from "./ui/index.js";
+import { Card, CardContent, CardHeader, CardTitle, Button, Badge, Input, Textarea, Checkbox, Tabs, TabsList, TabsTrigger, TabsContent } from "./ui/index.jsx";
 import { AlertTriangle, BookOpenText, Gauge, ListChecks, ListTodo, Map, Navigation, Pause, Play, Radio, RotateCcw, Square } from "lucide-react";
 import { motion } from "framer-motion";
 
